@@ -22,7 +22,8 @@ The MySQL database is optimized for analytical querying using a Star Schema mode
 * **Dimension Table 2:** `Dim_Endpoints` (Tracks api_route and http_method)
 
 ##  Dashboard Preview
-<img width="903" height="503" alt="image" src="https://github.com/user-attachments/assets/95933fac-0a30-4acd-b741-3bb6187d63b0" />
+<img width="903" height="505" alt="image" src="https://github.com/user-attachments/assets/3dc60702-13ac-43a1-b41c-e2d48cd6c7de" />
+
 
 
 ##  Key Business Insights Extracted
